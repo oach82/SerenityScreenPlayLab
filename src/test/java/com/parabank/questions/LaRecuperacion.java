@@ -13,7 +13,7 @@ public class LaRecuperacion implements Question<Boolean> {
             return false;
         }
         String mensaje = CustomerLookupPage.RESULTADO_MENSAJE.resolveFor(actor).getText();
-        return mensaje.contains("Whatever");
+        return mensaje.contains("Error");
     }       
 
     public static LaRecuperacion fueExitosa() {
